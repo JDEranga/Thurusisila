@@ -34,6 +34,9 @@ export const metadata: Metadata = {
       sizes: "84x84",
     },
   },
+  verification: {
+    google: "A1VJ7J0h-KTtUgKsRN7C3MssvaXFoA_4fgm7oM3M5M8",
+  },
 };
 
 export default function RootLayout({
